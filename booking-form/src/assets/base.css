@@ -1,0 +1,45 @@
+/* Minimalist European Style - Base Styles */
+
+:root {
+  --color-primary: #2c3e50;
+  --color-background: #faf9f7;
+  --color-surface: #ffffff;
+  --color-border: #d0d0d0;
+  --color-border-light: #e8e8e8;
+  --color-text: #2c3e50;
+  --color-text-muted: #666666;
+  --color-text-light: #a0a0a0;
+  --color-error: #c0392b;
+  --color-success: #27ae60;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--color-text);
+  background-color: var(--color-background);
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    'Helvetica Neue',
+    Arial,
+    sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#app {
+  width: 100%;
+  min-height: 100vh;
+}

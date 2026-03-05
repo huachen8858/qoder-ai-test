@@ -1,0 +1,29 @@
+@import './base.css';
+
+/* App container */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 48px 24px;
+}
+
+/* Form container */
+.form-container {
+  width: 100%;
+  max-width: 480px;
+  background-color: var(--color-surface);
+  padding: 48px;
+  border-radius: 2px;
+}
+
+@media (max-width: 600px) {
+  .app {
+    padding: 24px 16px;
+  }
+  
+  .form-container {
+    padding: 32px 24px;
+  }
+}
